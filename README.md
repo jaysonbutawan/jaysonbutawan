@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/workspace.svg" alt="A Fullstack Developer | Web & Mobile Applications" width="100%" />
+  <img src="./profile-3d-contrib/workspace.svg" alt="A Fullstack Developer | Web & Mobile Applications" width="100%" />
 </p>
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcyKLUctmoG/giphy.gif" width="35"> Hi, I'm Jayson Butawan 
