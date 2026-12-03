@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="A developer at a desk playing Super Mario on an old Macintosh, with a coffee mug on the side. A Fullstack Developer, Web and Mobile Applications." xmlns:c2pa="http://c2pa.org/manifest">
+  <title>A Fullstack Developer | Web &amp; Mobile Applications</title>
+  <defs>
+    <!-- 4x4 diagonal background -->
+    <pattern id="diag" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#000"/>
+      <path d="M-1 1 L1 -1 M0 4 L4 0 M3 5 L5 3" stroke="#2b2b2b" stroke-width="1"/>
+    </pattern>
+    <!-- Mario ground bricks -->
+    <pattern id="brick" width="16" height="8" patternUnits="userSpaceOnUse">
+      <rect width="16" height="8" fill="#000"/>
+      <path d="M0 .5H16 M0 4.5H16 M4 0V4 M12 4V8" stroke="#fff" stroke-width="1" opacity=".75"/>
+    </pattern>
+    <clipPath id="scr"><rect x="391" y="196" width="118" height="88" rx="6"/></clipPath>
+    <clipPath id="type">
+      <rect x="76" y="32" height="44" width="0">
+        <animate attributeName="width" values="0;648;648;0" keyTimes="0;0.45;0.9;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#diag)"/>
+
+  <!-- Title line (typing) -->
+  <text x="76" y="62" font-family="'Courier New', Courier, monospace" font-size="22" font-weight="bold" fill="#fff" textLength="648" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">A Fullstack Developer | Web &amp; Mobile Applications</text>
+  <rect x="76" y="41" width="10" height="26" fill="#fff">
+    <animate attributeName="x" values="76;724;724;76" keyTimes="0;0.45;0.9;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Floor -->
+  <line x1="0" y1="438" x2="800" y2="438" stroke="#3a3a3a" stroke-width="2"/>
+
+  <!-- Desk -->
+  <rect x="70" y="356" width="14" height="82" fill="#bdbdbd"/>
+  <rect x="716" y="356" width="14" height="82" fill="#bdbdbd"/>
+  <rect x="40" y="340" width="720" height="16" rx="3" fill="#ececec"/>
+  <rect x="40" y="352" width="720" height="4" rx="2" fill="#9a9a9a"/>
+
+  <!-- Old Macintosh -->
+  <rect x="350" y="330" width="200" height="10" rx="3" fill="#b9b9b9"/>
+  <rect x="365" y="170" width="170" height="164" rx="14" fill="#dcdcdc"/>
+  <rect x="400" y="176" width="100" height="5" rx="2" fill="#a8a8a8"/>
+  <rect x="383" y="188" width="134" height="104" rx="9" fill="#111" stroke="#8c8c8c" stroke-width="2"/>
+  <rect x="400" y="312" width="64" height="5" rx="2" fill="#2e2e2e"/>
+  <circle cx="520" cy="314" r="2.5" fill="#fff">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Screen: Super Mario -->
+  <g clip-path="url(#scr)">
+    <rect x="391" y="196" width="118" height="88" fill="#f4f4f4"/>
+    <text x="397" y="207" font-family="monospace" font-size="7" font-weight="bold" fill="#000">MARIO   WORLD 1-1</text>
+
+    <!-- clouds -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-150 0" dur="10s" repeatCount="indefinite"/>
+      <g fill="#fff" stroke="#000" stroke-width="1">
+        <ellipse cx="520" cy="223" rx="14" ry="6"/>
+        <circle cx="515" cy="218" r="6"/>
+        <circle cx="526" cy="217" r="7"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-150 0" dur="10s" begin="-5s" repeatCount="indefinite"/>
+      <g fill="#fff" stroke="#000" stroke-width="1" transform="translate(0 -10)">
+        <ellipse cx="520" cy="223" rx="10" ry="4.5"/>
+        <circle cx="517" cy="219" r="4.5"/>
+        <circle cx="525" cy="218.5" r="5"/>
+      </g>
+    </g>
+
+    <!-- coin -->
+    <ellipse cx="470" cy="228" rx="5" ry="6" fill="#fff" stroke="#000" stroke-width="1.5">
+      <animate attributeName="rx" values="5;1;5" dur="0.8s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- pipe -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-140 0" dur="3s" repeatCount="indefinite"/>
+      <rect x="509" y="250" width="16" height="18" fill="#000"/>
+      <rect x="507" y="246" width="20" height="6" fill="#000"/>
+      <rect x="512" y="254" width="2" height="12" fill="#fff" opacity=".6"/>
+    </g>
+
+    <!-- ground -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-16 0" dur="0.4s" repeatCount="indefinite"/>
+      <rect x="391" y="268" width="150" height="16" fill="url(#brick)"/>
+    </g>
+
+    <!-- Mario -->
+    <g transform="translate(428 248.5)">
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0;0 0;0 -32;0 0;0 0" keyTimes="0;0.33;0.58;0.78;1"
+          calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.6 0 0.8 0.2;0 0 1 1"
+          dur="3s" repeatCount="indefinite"/>
+        <g transform="scale(1.5)">
+          <rect x="2" y="0" width="6" height="2" fill="#000"/>
+          <rect x="2" y="2" width="8" height="1" fill="#000"/>
+          <rect x="2" y="3" width="6" height="3" fill="#000"/>
+          <rect x="6" y="3.5" width="1" height="1" fill="#fff"/>
+          <rect x="5" y="5" width="3" height="1" fill="#fff"/>
+          <rect x="1" y="6" width="8" height="4" fill="#000"/>
+          <rect x="0" y="7" width="2" height="3" fill="#000"/>
+          <rect x="8" y="7" width="2" height="3" fill="#000"/>
+          <rect x="3" y="7" width="1" height="1" fill="#fff"/>
+          <rect x="6" y="7" width="1" height="1" fill="#fff"/>
+          <rect x="2" y="10" width="3" height="3" fill="#000"/>
+          <rect x="6" y="10" width="3" height="3" fill="#000"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Keyboard -->
+  <rect x="250" y="334" width="90" height="6" rx="2" fill="#dcdcdc"/>
+  <line x1="254" y1="337" x2="336" y2="337" stroke="#7a7a7a" stroke-width="1.5" stroke-dasharray="3 2"/>
+
+  <!-- Chair -->
+  <rect x="122" y="290" width="14" height="95" rx="7" fill="#8a8a8a"/>
+  <rect x="124" y="382" width="100" height="12" rx="6" fill="#8a8a8a"/>
+  <rect x="168" y="394" width="8" height="30" fill="#6e6e6e"/>
+  <rect x="130" y="424" width="84" height="6" rx="3" fill="#6e6e6e"/>
+  <circle cx="136" cy="433" r="4" fill="#6e6e6e"/>
+  <circle cx="208" cy="433" r="4" fill="#6e6e6e"/>
+
+  <!-- Developer -->
+  <rect x="240" y="376" width="18" height="50" rx="7" fill="#b5b5b5"/>
+  <rect x="236" y="420" width="34" height="10" rx="5" fill="#fff"/>
+  <rect x="180" y="366" width="72" height="20" rx="9" fill="#b5b5b5"/>
+  <path d="M184 286 Q206 270 228 284 L226 376 L178 378 Q172 330 184 286 Z" fill="#e6e6e6"/>
+  <path d="M200 296 L224 328" stroke="#e6e6e6" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="0.3s" repeatCount="indefinite"/>
+    <path d="M224 328 L288 332" stroke="#e6e6e6" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <circle cx="291" cy="332" r="6" fill="#f0f0f0"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 1.5;0 0" dur="2s" repeatCount="indefinite"/>
+    <rect x="202" y="268" width="14" height="16" fill="#e0e0e0"/>
+    <circle cx="210" cy="252" r="22" fill="#f0f0f0"/>
+    <path d="M188 250 Q188 226 210 227 Q232 227 232 246 Q220 238 204 242 Q194 244 188 250 Z" fill="#777"/>
+    <path d="M188 252 Q190 222 212 222 Q232 222 232 248" stroke="#fff" stroke-width="4" fill="none"/>
+    <rect x="184" y="246" width="10" height="16" rx="4" fill="#fff"/>
+    <circle cx="224" cy="254" r="6" fill="none" stroke="#000" stroke-width="1.5"/>
+    <line x1="218" y1="254" x2="196" y2="252" stroke="#000" stroke-width="1.5"/>
+    <circle cx="224" cy="254" r="1.8" fill="#000"/>
+    <path d="M222 266 Q228 269 232 265" stroke="#000" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Coffee mug -->
+  <path d="M680 272 Q716 272 716 303 Q716 332 680 332" stroke="#f2f2f2" stroke-width="9" fill="none"/>
+  <path d="M590 252 L590 328 Q590 340 602 340 L668 340 Q680 340 680 328 L680 252 Z" fill="#f2f2f2"/>
+  <ellipse cx="635" cy="252" rx="45" ry="9" fill="#f2f2f2"/>
+  <ellipse cx="635" cy="252" rx="40" ry="6.5" fill="#2b2b2b"/>
+
+  <!-- Steam -->
+  <g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M620 240 Q612 226 620 214 Q628 202 620 190" opacity="0">
+      <animate attributeName="opacity" values="0;.7;0" dur="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M636 240 Q628 226 636 214 Q644 202 636 190" opacity="0">
+      <animate attributeName="opacity" values="0;.7;0" dur="3s" begin="-1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14" dur="3s" begin="-1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M652 240 Q644 226 652 214 Q660 202 652 190" opacity="0">
+      <animate attributeName="opacity" values="0;.7;0" dur="3s" begin="-2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14" dur="3s" begin="-2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Sticker: AWS clicker -->
+  <circle cx="614" cy="300" r="17" fill="#000" stroke="#fff" stroke-width="2"/>
+  <text x="613" y="299" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#fff">aws</text>
+  <path d="M602 306 Q609 311 616 306" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <g transform="translate(621 303)">
+    <circle r="0" fill="none" stroke="#fff" stroke-width="1.5" opacity="0">
+      <animate attributeName="r" values="0;0;12" keyTimes="0;0.5;1" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.9;0" keyTimes="0;0.5;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2 -2;0 0" dur="1.6s" repeatCount="indefinite"/>
+      <polygon points="0,0 0,12 3,9 6,15 8,14 5,8 9,8" fill="#fff" stroke="#000" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- Sticker: sleep 404 not found -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-4 657 306;4 657 306;-4 657 306" dur="3s" repeatCount="indefinite"/>
+    <rect x="636" y="284" width="42" height="44" rx="4" fill="#fff" stroke="#000" stroke-width="1"/>
+    <rect x="639" y="287" width="36" height="38" fill="none" stroke="#000" stroke-width=".6" stroke-dasharray="2 1"/>
+    <text x="657" y="297" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" font-weight="bold" fill="#000">sleep</text>
+    <text x="657" y="312" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="15" font-weight="bold" fill="#000">404</text>
+    <text x="657" y="322" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="6.5" font-weight="bold" fill="#000">not found</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2M2U5NGZmOC00Zjc5LTQxZjQtOTQwMi0zNDgyNGVmMjdmMDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaB36lv6+OPgpF7EfX4EiNvYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0Mzk0MTU5Ny1mNWYwLTRhZjEtYjEzMS0yMWQ3MjI1ZWJlYzdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNooApqbKOHJWsxzfc5UdDwBQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggpJ6KqgoU338H0F9y9i0eo5SaiGl+dgASbWZfO4TlkVmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKtCrW9qMp6BwGbjbN6XsXwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILZPgW4aw8smw76x606mrgIXc5iQqIvORhOoq2cVsNueZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSvKZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYzZTk0ZmY4LTRmNzktNDFmNC05NDAyLTM0ODI0ZWYyN2YwOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmEwODdiNzRhLTVhZjktNGU0Zi05MTE5LWM3YmZhYzY1MzU0NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCknoqqChTffwfQX3L2LR6jlJqIaX52ABJtZl87hOWRWaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggnjUuVi3LyTVMk79pNKYz6AkdSq4bcq7GKAd1kcGr3kOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCpH0NsfchdkXj4mx75MsumU4vJesOFEz2omjoedozYp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOUvc5tBA3R8UEludVMXu4m2KnAbYrul5lEyNapGPFh6X876ohVGS5WwX/HnwmBmDTMURbzjhWWs8NAFQjmFKq4=</c2pa:manifest></metadata></svg>
